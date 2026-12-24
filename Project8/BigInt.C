@@ -312,6 +312,7 @@ BigInt BigInt::operator+(const BigInt& other)
 	else
 	{
 		tmp = pureSum(*this, other);
+		tmp.isMinus = isMinus;
 	}
 	return tmp;
 }
@@ -382,13 +383,13 @@ BigInt BigInt::operator*(const BigInt& other)
 	        {
 	                sum[pb->size] = carry;
 	                delete[] tmp[t].s;
-	                tmp[t].s = new char[pb->size + ps->size +1];
+	                tmp[t].s = new char[len + 1];
 	                tmp[t].size = pb->size + 1;
 	        }
 	        else
 	        {
 	                delete[] tmp[t].s;
-	                tmp[t].s = new char[pb->size + ps->size +1];
+	                tmp[t].s = new char[len];
 	                tmp[t].size = pb -> size;
 	        }
 	        int tmp_i = 0;
@@ -406,11 +407,11 @@ BigInt BigInt::operator*(const BigInt& other)
 	        tmp[t].s[tmp[t].size] = '\0';
 		t++;
         }
-        for (int i = 0; i < pb->size; i++)
+        for (int i = 0; i < ps->size; i++)
         {
         	finalSum += tmp[i];
         	finalSum.whetherZero();
-        }
+       }
         delete[] tmp;
         if(pb->isMinus == ps->isMinus)
         {
@@ -508,6 +509,10 @@ BigInt BigInt::pureSum(const BigInt& a, const BigInt& b)
 		j++;
 	}
 	tmp.isMinus = false;
+	if(a.isZero == true && b.isZero == true)
+		tmp.isZero = true;
+	else
+		tmp.isZero = false;
 	return tmp;
 }
 
@@ -550,6 +555,7 @@ BigInt BigInt::pureSub(const BigInt& a, const BigInt& b)
 		if(pb->s[tmp_i] > ps->s[i])
 		{
 			result.s[k] = pb->s[tmp_i] - ps->s[i] + carry + '0';
+			carry = 0;
 		}
 		else if(pb->s[tmp_i] == ps->s[i])
 		{

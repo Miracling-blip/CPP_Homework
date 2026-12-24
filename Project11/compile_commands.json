@@ -1,0 +1,82 @@
+[
+  {
+    "directory": "/home/thinkpad/cpp/Project11",
+    "command": "g++ -std=c++11 -Wall -Wextra -g -c BloodPack.C",
+    "file": "/home/thinkpad/cpp/Project11/BloodPack.C"
+  },
+  {
+    "directory": "/home/thinkpad/cpp/Project11",
+    "command": "g++ -std=c++11 -Wall -Wextra -g -c Bomber.C",
+    "file": "/home/thinkpad/cpp/Project11/Bomber.C"
+  },
+  {
+    "directory": "/home/thinkpad/cpp/Project11",
+    "command": "g++ -std=c++11 -Wall -Wextra -g -c Bullet.C",
+    "file": "/home/thinkpad/cpp/Project11/Bullet.C"
+  },
+  {
+    "directory": "/home/thinkpad/cpp/Project11",
+    "command": "g++ -std=c++11 -Wall -Wextra -g -c Game.C",
+    "file": "/home/thinkpad/cpp/Project11/Game.C"
+  },
+  {
+    "directory": "/home/thinkpad/cpp/Project11",
+    "command": "g++ -std=c++11 -Wall -Wextra -g -c Gui.C",
+    "file": "/home/thinkpad/cpp/Project11/Gui.C"
+  },
+  {
+    "directory": "/home/thinkpad/cpp/Project11",
+    "command": "g++ -std=c++11 -Wall -Wextra -g -c HeavyTank.C",
+    "file": "/home/thinkpad/cpp/Project11/HeavyTank.C"
+  },
+  {
+    "directory": "/home/thinkpad/cpp/Project11",
+    "command": "g++ -std=c++11 -Wall -Wextra -g -c Item.C",
+    "file": "/home/thinkpad/cpp/Project11/Item.C"
+  },
+  {
+    "directory": "/home/thinkpad/cpp/Project11",
+    "command": "g++ -std=c++11 -Wall -Wextra -g -c LightTank.C",
+    "file": "/home/thinkpad/cpp/Project11/LightTank.C"
+  },
+  {
+    "directory": "/home/thinkpad/cpp/Project11",
+    "command": "g++ -std=c++11 -Wall -Wextra -g -c Mine.C",
+    "file": "/home/thinkpad/cpp/Project11/Mine.C"
+  },
+  {
+    "directory": "/home/thinkpad/cpp/Project11",
+    "command": "g++ -std=c++11 -Wall -Wextra -g -c MyTank.C",
+    "file": "/home/thinkpad/cpp/Project11/MyTank.C"
+  },
+  {
+    "directory": "/home/thinkpad/cpp/Project11",
+    "command": "g++ -std=c++11 -Wall -Wextra -g -c NormalTank.C",
+    "file": "/home/thinkpad/cpp/Project11/NormalTank.C"
+  },
+  {
+    "directory": "/home/thinkpad/cpp/Project11",
+    "command": "g++ -std=c++11 -Wall -Wextra -g -c Obstacle.C",
+    "file": "/home/thinkpad/cpp/Project11/Obstacle.C"
+  },
+  {
+    "directory": "/home/thinkpad/cpp/Project11",
+    "command": "g++ -std=c++11 -Wall -Wextra -g -c Rocket.C",
+    "file": "/home/thinkpad/cpp/Project11/Rocket.C"
+  },
+  {
+    "directory": "/home/thinkpad/cpp/Project11",
+    "command": "g++ -std=c++11 -Wall -Wextra -g -c Tank.C",
+    "file": "/home/thinkpad/cpp/Project11/Tank.C"
+  },
+  {
+    "directory": "/home/thinkpad/cpp/Project11",
+    "command": "g++ -std=c++11 -Wall -Wextra -g -c Weapon.C",
+    "file": "/home/thinkpad/cpp/Project11/Weapon.C"
+  },
+  {
+    "directory": "/home/thinkpad/cpp/Project11",
+    "command": "g++ -std=c++11 -Wall -Wextra -g -c main.C",
+    "file": "/home/thinkpad/cpp/Project11/main.C"
+  }
+]
