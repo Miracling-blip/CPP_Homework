@@ -34,3 +34,9 @@ build/
 cmake-build-*/
 *Zone.Identifier*
 *:Zone.Identifier
+
+# IDE 与备份/生成物
+.vs/
+bin/
+obj/
+*.save
